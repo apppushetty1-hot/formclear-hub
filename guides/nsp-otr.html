@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>National Scholarship Portal (NSP) &amp; OTR Helper — One-Time Registration, Aadhaar FaceRD Auth, Nodal Verification, Defect Fixes &amp; PFMS Tracking | FormClear</title>
+<meta name="description" content="NSP fixes: One-Time Registration (OTR) generation, Aadhaar FaceRD face-authentication app errors, tracking Institute and District Nodal Officer verification, defect application resubmission and PFMS payment status. Official links to scholarships.gov.in and pfms.nic.in.">
+<link rel="canonical" href="https://formclear-hub.pages.dev/guides/nsp-otr.html">
+<meta name="theme-color" content="#0c2650">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="National Scholarship Portal (NSP) &amp; OTR Helper — One-Time Registration, Aadhaar FaceRD Auth, Nodal Verification, Defect Fixes &amp; PFMS Tracking | FormClear">
+<meta property="og:description" content="NSP fixes: One-Time Registration (OTR) generation, Aadhaar FaceRD face-authentication app errors, tracking Institute and District Nodal Officer verification, defect application resubmission and PFMS payment status. Official links to scholarships.gov.in and pfms.nic.in.">
+<meta property="og:url" content="https://formclear-hub.pages.dev/guides/nsp-otr.html">
+<meta property="og:site_name" content="FormClear">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="NSP &amp; OTR — FormClear">
+<meta name="twitter:description" content="NSP fixes: One-Time Registration (OTR) generation, Aadhaar FaceRD face-authentication app errors, tracking Institute and District Nodal Officer verification, defect application resubmission and PFMS payment status. Official links to scholarships.gov.in and pfms.nic.in.">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/main.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "One-Time Registration (OTR) number generation",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "1. OTR is a one-time registration tied to your Aadhaar. You generate it once and use the same OTR number for every NSP application. 2. Open scholarships.gov.in → click “OTR” / “One Time Registration” → enter the Aadhaar number and the Aadhaar-linked mobile → send OTP. 3. Enter the OTP, then complete face authentication when the page opens the Aadhaar FaceRD app (keep the app installed — see fix #2). 4. Accept the consent check-boxes and submit. The OTR number appears on screen and is sent by SMS/email — screenshot it immediately. 5. “OTR already exists for this Aadhaar” means it was created before: use “Get OTR / Forgot OTR” on the same page with Aadhaar OTP + face auth to retrieve the number. 6. If the Aadhaar-linked mobile is not working, update the mobile at an Aadhaar centre first — OTR cannot be generated without the Aadhaar OTP and face match."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Aadhaar FaceRD / face-authentication app errors",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "1. The NSP OTR page does not take a selfie by itself — it calls an installed app called AadhaarFaceRD (by UIDAI) to perform the face match. 2. Install “AadhaarFaceRD” from the Play Store (search the exact name), open it once and allow camera and internet permissions. 3. Return to the NSP page, enter the Aadhaar OTP and tap the face-auth button. The AadhaarFaceRD app opens — keep your face inside the circle, in good light, spectacles and mask off. 4. “UIDAI app not installed” appears when the app was removed or blocked from installation — reinstall it and allow the installation if Play Protect flagged it. 5. “Authentication failed” — retry after 30 minutes; repeated immediate attempts are blocked. A plain background, front-facing light and stable internet raise the success rate. 6. On a phone without the Play Store, use another phone with the same Aadhaar — the OTR is tied to Aadhaar, not to the device."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Institute & District Nodal Officer verification tracking",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "1. After submission, NSP moves the application through: Institute Nodal Officer (INO) verification → District Nodal Officer (DNO) verification → sanction → PFMS payment. 2. Log in to NSP → “Application Status” to see the exact stage and the date of the last action. 3. If it shows “Pending at Institute” for more than 15 days, visit the college scholarship section with the application ID — the INO has to verify your attendance, marks and fees physically. 4. After the institute, the file goes to the District Nodal Officer of your district (for most schemes). DNO verification usually needs no visit from you. 5. If the institute has verified but the status has not moved in 3 weeks, contact the District Nodal Officer through the district education or social welfare office with the application ID. 6. Keep the acknowledgement printout and screenshots — every escalation asks for the application ID and dates."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Defect application resubmission",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "1. A “defect” means the application was returned for a correction — it is not a rejection. The defect reason is written in red on the application page. 2. Log in → Application Status → open the application → read each defect line (for example wrong bank IFSC, blurred photo, missing certificate). 3. Fix only the flagged fields; do not change other details — changing verified data re-triggers institute verification. 4. Re-upload documents in the exact format shown (size + JPEG/PDF). Use the offline Doc Fixer if file size is the issue. 5. Click “Resubmit” before the defect last date printed on the page — after that the application closes and you must wait for the next season. 6. Inform the institute that you have resubmitted, since the file returns to the INO queue."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "PFMS payment status tracking",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "1. Once sanctioned, the money is released through PFMS to your Aadhaar-seeded bank account. The NSP status page shows the sanction; PFMS shows the payment. 2. Open pfms.nic.in → “Know Your Payment” → enter the account number + IFSC or the Aadhaar number → search. 3. The PFMS page lists the payment and its status: “Sent to bank”, “Credit confirmed” or a failure reason. 4. If NSP says sanctioned but PFMS shows nothing after 3–4 weeks, contact the institute nodal officer to confirm the payment file was uploaded. 5. “Account not seeded / DBT failure” → check Aadhaar seeding on myaadhaar.uidai.gov.in and fix it first — see the NPCI seeding fix. 6. Once seeding is fixed, the next payment batch retries automatically — no re-application is needed."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://formclear-hub.pages.dev/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "NSP & OTR",
+   "item": "https://formclear-hub.pages.dev/guides/nsp-otr.html"
+  }
+ ]
+}
+</script>
+</head>
+<body data-page="guide" data-guide="nsp-otr">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">FC</span><span class="brand-text">FormClear<small>Zero-Confusion Portal Hub</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="../index.html">Home</a><a href="../tools/doc-fixer.html">Doc Fixer</a><a href="../legal/about.html">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › Scholarships › NSP &amp; OTR</nav>
+  <section class="guide-hero" aria-labelledby="guide-title">
+    <div class="guide-top">
+      <span class="badge badge-domain">Official: scholarships.gov.in</span>
+      <div class="lang-toggle" role="group" aria-label="Language / ಭಾಷೆ">
+        <button type="button" data-lang="en" aria-pressed="true">English</button>
+        <button type="button" data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+      </div>
+    </div>
+    <h1 id="guide-title" data-en="National Scholarship Portal (NSP) &amp; OTR Helper" data-kn="ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (NSP) ಮತ್ತು OTR ಸಹಾಯಕ">National Scholarship Portal (NSP) &amp; OTR Helper</h1>
+    <p class="lede" data-en="Generate the OTR with Aadhaar OTP + face authentication, get past the FaceRD app errors, follow the institute and district verification stages, resubmit a defect and track the PFMS payment." data-kn="ಆಧಾರ್ OTP + ಮುಖ ದೃಢೀಕರಣದೊಂದಿಗೆ OTR ಪಡೆಯಿರಿ, FaceRD ಆ್ಯಪ್ ದೋಷ ಪರಿಹರಿಸಿ, ಕಾಲೇಜ್ ಮತ್ತು ಜಿಲ್ಲಾ ಪರಿಶೀಲನೆಯ ಹಂತಗಳನ್ನು ಗಮನಿಸಿ, defect ಸರಿಪಡಿಸಿ PFMS ಪಾವತಿ ಟ್ರ್ಯಾಕ್ ಮಾಡಿ.">Generate the OTR with Aadhaar OTP + face authentication, get past the FaceRD app errors, follow the institute and district verification stages, resubmit a defect and track the PFMS payment.</p>
+    <div class="meta-row"><span class="badge badge-kn">All-India</span><span class="badge">Scholarships</span><span class="badge badge-live">Updated Dec 2026</span></div>
+  </section>
+  <section class="section" aria-labelledby="actions-h">
+    <div class="section-head"><span class="section-num">2</span><h2 id="actions-h" data-en="Direct Official Actions" data-kn="ನೇರ ಅಧಿಕೃತ ಕ್ರಿಯೆಗಳು">Direct Official Actions</h2></div>
+    <div class="action-bar">
+      <a class="btn btn-primary" href="https://scholarships.gov.in/" target="_blank" rel="noopener noreferrer"><span><span data-en="NSP Portal (scholarships.gov.in)" data-kn="NSP ಪೋರ್ಟಲ್ (scholarships.gov.in)">NSP Portal (scholarships.gov.in)</span><br><small>National Scholarship Portal home</small></span></a>
+      <a class="btn" href="https://scholarships.gov.in/otr" target="_blank" rel="noopener noreferrer"><span><span data-en="OTR — One-Time Registration" data-kn="OTR — ಒನ್ ಟೈಮ್ ರಿಜಿಸ್ಟ್ರೇಷನ್">OTR — One-Time Registration</span><br><small>Generate or recover your OTR (also linked on the NSP home page)</small></span></a>
+      <a class="btn" href="https://pfms.nic.in/" target="_blank" rel="noopener noreferrer"><span><span data-en="Track Payment (PFMS)" data-kn="ಪಾವತಿ ಟ್ರ್ಯಾಕ್ (PFMS)">Track Payment (PFMS)</span><br><small>Know Your Payment → account number / Aadhaar</small></span></a>
+      <a class="btn" href="https://uidai.gov.in/" target="_blank" rel="noopener noreferrer"><span><span data-en="Aadhaar Face Auth Info (UIDAI)" data-kn="ಆಧಾರ್ ಫೇಸ್ ಆಥ್ ಮಾಹಿತಿ (UIDAI)">Aadhaar Face Auth Info (UIDAI)</span><br><small>Install “AadhaarFaceRD” by UIDAI from the Play Store</small></span></a>
+    </div>
+    <p class="note">All four buttons open the official scholarships.gov.in page in a new tab. Check the domain in the address bar before typing anything.</p>
+  </section>
+  <section class="section" id="checklist" aria-labelledby="checklist-h">
+    <div class="section-head"><span class="section-num">3</span><h2 id="checklist-h" data-en="Zero-Rejection Document Checklist" data-kn="ಶೂನ್ಯ-ತಿರಸ್ಕಾರ ದಾಖಲೆ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ">Zero-Rejection Document Checklist</h2></div>
+    <p data-en="Tick each box as you keep the document ready. Ticks are stored only in this browser on your phone — nothing is sent anywhere." data-kn="ದಾಖಲೆ ಸಿದ್ಧವಾದಂತೆ ಟಿಕ್ ಮಾಡಿ. ಟಿಕ್‌ಗಳು ನಿಮ್ಮ ಫೋನ್ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತವೆ — ಎಲ್ಲಿಗೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.">Tick each box as you keep the document ready. Ticks are stored only in this browser on your phone — nothing is sent anywhere.</p>
+    <div class="ready-row">
+      <progress id="ready-meter" max="10" value="0" aria-label="Checklist readiness"></progress>
+      <span class="ready-text"><strong id="ready-count">0 / 10</strong> <span data-en="ready" data-kn="ಸಿದ್ಧ">ready</span></span>
+      <button class="btn btn-sm" type="button" id="reset-checks" data-en="Reset checklist" data-kn="ಪಟ್ಟಿ ಮರುಹೊಂದಿಸಿ">Reset checklist</button>
+    </div>
+    <ul class="checklist">
+      <li class="check-item"><label><input type="checkbox" data-key="aadhaar"><span><span data-en="Aadhaar number with the Aadhaar-linked mobile" data-kn="ಆಧಾರ್ ಲಿಂಕ್ ಮೊಬೈಲ್ ಇರುವ ಆಧಾರ್ ಸಂಖ್ಯೆ">Aadhaar number with the Aadhaar-linked mobile</span><span class="spec">OTP and face authentication are tied to this number</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="faceapp"><span><span data-en="Aadhaar FaceRD app installed from the Play Store" data-kn="Play Store ನಿಂದ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ Aadhaar FaceRD ಆ್ಯಪ್">Aadhaar FaceRD app installed from the Play Store</span><span class="spec">Search “AadhaarFaceRD” (UIDAI) · camera permission at first run</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="bank"><span><span data-en="Bank account in the student&#x27;s own name, Aadhaar-seeded" data-kn="ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರಿನಲ್ಲೇ ಇರುವ, ಆಧಾರ್ ಸೀಡ್ ಆದ ಬ್ಯಾಂಕ್ ಖಾತೆ">Bank account in the student&#x27;s own name, Aadhaar-seeded</span><span class="spec">Joint accounts are rejected · check on myAadhaar</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="marks"><span><span data-en="10th &amp; 12th marks cards (renewal: last-year marks card)" data-kn="10ನೇ ಮತ್ತು 12ನೇ ಅಂಕಪಟ್ಟಿಗಳು (ನವೀಕರಣಕ್ಕೆ ಹಿಂದಿನ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ)">10th &amp; 12th marks cards (renewal: last-year marks card)</span><span class="spec">JPEG or one PDF under 200 KB each</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="income"><span><span data-en="Income certificate if the scheme asks for it" data-kn="ಯೋಜನೆ ಕೇಳಿದರೆ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ">Income certificate if the scheme asks for it</span><span class="spec">Issued within the last year</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="caste"><span><span data-en="Caste / category certificate if applicable" data-kn="ಅನ್ವಯವಾದರೆ ಜಾತಿ / ವರ್ಗ ಪ್ರಮಾಣಪತ್ರ">Caste / category certificate if applicable</span><span class="spec">Name spelling must match the marks card</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="bonafide"><span><span data-en="Institute bonafide / admission certificate" data-kn="ಕಾಲೇಜ್ ಬೋನಾಫೈಡ್ / ಪ್ರವೇಶ ಪ್ರಮಾಣಪತ್ರ">Institute bonafide / admission certificate</span><span class="spec">Signed by the college with stamp</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="photo"><span><span data-en="Passport photo" data-kn="ಪಾಸ್‌ಪೋರ್ಟ್ ಫೋಟೋ">Passport photo</span><span class="spec">JPEG · 10–200 KB as shown on the upload box</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="sign"><span><span data-en="Signature" data-kn="ಸಹಿ">Signature</span><span class="spec">JPEG · 4–40 KB as shown on the upload box</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="otr"><span><span data-en="OTR number (one per Aadhaar)" data-kn="OTR ಸಂಖ್ಯೆ (ಒಂದು ಆಧಾರ್‌ಗೆ ಒಂದು)">OTR number (one per Aadhaar)</span><span class="spec">Never create a second OTR for the same Aadhaar</span></span></label></li>
+    </ul>
+    <div class="dep-warning" role="note">
+      <h3 data-en="Order — Aadhaar → OTR → Application → Institute → District Nodal → PFMS" data-kn="ಕ್ರಮ — ಆಧಾರ್ → OTR → ಅರ್ಜಿ → ಕಾಲೇಜ್ → ಜಿಲ್ಲಾ ನೋಡಲ್ → PFMS">Order — Aadhaar → OTR → Application → Institute → District Nodal → PFMS</h3>
+      <div class="dep-chain">
+        <span class="dep-step">Aadhaar + FaceRD</span>
+        <span class="dep-arrow" aria-hidden="true">→</span>
+        <span class="dep-step">OTR number</span>
+        <span class="dep-arrow" aria-hidden="true">→</span>
+        <span class="dep-step">NSP application</span>
+        <span class="dep-arrow" aria-hidden="true">→</span>
+        <span class="dep-step">Institute verification</span>
+        <span class="dep-arrow" aria-hidden="true">→</span>
+        <span class="dep-step">District nodal verification</span>
+        <span class="dep-arrow" aria-hidden="true">→</span>
+        <span class="dep-step">PFMS payment</span>
+      </div>
+      <ol>
+        <li data-en="Aadhaar first: confirm the linked mobile is active and install the AadhaarFaceRD app." data-kn="ಮೊದಲು ಆಧಾರ್: ಲಿಂಕ್ ಆದ ಮೊಬೈಲ್ ಸಕ್ರಿಯವಾಗಿದೆಯೇ ಖಚಿತಪಡಿಸಿ, AadhaarFaceRD ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ.">Aadhaar first: confirm the linked mobile is active and install the AadhaarFaceRD app.</li>
+        <li data-en="Generate the OTR with Aadhaar OTP + face authentication and save the OTR number." data-kn="ಆಧಾರ್ OTP + ಮುಖ ದೃಢೀಕರಣದೊಂದಿಗೆ OTR ಪಡೆದು ಸಂಖ್ಯೆ ಉಳಿಸಿಕೊಳ್ಳಿ.">Generate the OTR with Aadhaar OTP + face authentication and save the OTR number.</li>
+        <li data-en="Apply with the OTR, correct bank details and exact document sizes." data-kn="OTR ಬಳಸಿ ಅರ್ಜಿ ಹಾಕಿ, ಬ್ಯಾಂಕ್ ವಿವರ ಮತ್ತು ದಾಖಲೆಗಳ ಗಾತ್ರ ನಿಖರವಾಗಿರಲಿ.">Apply with the OTR, correct bank details and exact document sizes.</li>
+        <li data-en="The Institute Nodal Officer verifies attendance, marks and fees; then the District Nodal Officer verifies." data-kn="ಕಾಲೇಜ್ ನೋಡಲ್ ಅಧಿಕಾರಿ ಹಾಜರಿ, ಅಂಕ ಮತ್ತು ಶುಲ್ಕ ಪರಿಶೀಲಿಸುತ್ತಾರೆ; ನಂತರ ಜಿಲ್ಲಾ ನೋಡಲ್ ಅಧಿಕಾರಿ ಪರಿಶೀಲಿಸುತ್ತಾರೆ.">The Institute Nodal Officer verifies attendance, marks and fees; then the District Nodal Officer verifies.</li>
+        <li data-en="After sanction, PFMS credits the amount into your Aadhaar-seeded bank account." data-kn="ಮಂಜೂರಾದ ಮೇಲೆ PFMS ನಿಮ್ಮ ಆಧಾರ್ ಸೀಡ್ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಹಣ ಜಮಾ ಮಾಡುತ್ತದೆ.">After sanction, PFMS credits the amount into your Aadhaar-seeded bank account.</li>
+      </ol>
+    </div>
+  </section>
+  <section class="section" id="fixes" aria-labelledby="fixes-h">
+    <div class="section-head"><span class="section-num">4</span><h2 id="fixes-h" data-en="Common Errors &amp; Step-by-Step Fixes" data-kn="ಸಾಮಾನ್ಯ ದೋಷಗಳು ಮತ್ತು ಹಂತ-ಹಂತದ ಪರಿಹಾರ">Common Errors &amp; Step-by-Step Fixes</h2></div>
+    <div class="accordion">
+      <details class="acc" id="error-otr">
+        <summary data-en="One-Time Registration (OTR) number generation" data-kn="ಒನ್ ಟೈಮ್ ರಿಜಿಸ್ಟ್ರೇಷನ್ (OTR) ಸಂಖ್ಯೆ ಪಡೆಯುವುದು">One-Time Registration (OTR) number generation</summary>
+        <div class="acc-body">
+          <ol class="steps">
+            <li>OTR is a one-time registration tied to your Aadhaar. You generate it once and use the same OTR number for every NSP application.</li>
+            <li>Open scholarships.gov.in → click “OTR” / “One Time Registration” → enter the Aadhaar number and the Aadhaar-linked mobile → send OTP.</li>
+            <li>Enter the OTP, then complete face authentication when the page opens the Aadhaar FaceRD app (keep the app installed — see fix #2).</li>
+            <li>Accept the consent check-boxes and submit. The OTR number appears on screen and is sent by SMS/email — screenshot it immediately.</li>
+            <li>“OTR already exists for this Aadhaar” means it was created before: use “Get OTR / Forgot OTR” on the same page with Aadhaar OTP + face auth to retrieve the number.</li>
+            <li>If the Aadhaar-linked mobile is not working, update the mobile at an Aadhaar centre first — OTR cannot be generated without the Aadhaar OTP and face match.</li>
+          </ol>
+          <p class="tip"><strong>Tip:</strong> One Aadhaar = one OTR. Applying with a second OTR is rejected and blocks both records.</p>
+          <button class="copy-fix btn btn-sm" type="button" data-en="Copy Fix Steps" data-kn="ಪರಿಹಾರದ ಹಂತಗಳನ್ನು ನಕಲಿಸಿ">Copy Fix Steps</button>
+        </div>
+      </details>
+      <details class="acc" id="error-face-auth">
+        <summary data-en="Aadhaar FaceRD / face-authentication app errors" data-kn="Aadhaar FaceRD / ಮುಖ ದೃಢೀಕರಣ ಆ್ಯಪ್ ದೋಷಗಳು">Aadhaar FaceRD / face-authentication app errors</summary>
+        <div class="acc-body">
+          <ol class="steps">
+            <li>The NSP OTR page does not take a selfie by itself — it calls an installed app called AadhaarFaceRD (by UIDAI) to perform the face match.</li>
+            <li>Install “AadhaarFaceRD” from the Play Store (search the exact name), open it once and allow camera and internet permissions.</li>
+            <li>Return to the NSP page, enter the Aadhaar OTP and tap the face-auth button. The AadhaarFaceRD app opens — keep your face inside the circle, in good light, spectacles and mask off.</li>
+            <li>“UIDAI app not installed” appears when the app was removed or blocked from installation — reinstall it and allow the installation if Play Protect flagged it.</li>
+            <li>“Authentication failed” — retry after 30 minutes; repeated immediate attempts are blocked. A plain background, front-facing light and stable internet raise the success rate.</li>
+            <li>On a phone without the Play Store, use another phone with the same Aadhaar — the OTR is tied to Aadhaar, not to the device.</li>
+          </ol>
+          <button class="copy-fix btn btn-sm" type="button" data-en="Copy Fix Steps" data-kn="ಪರಿಹಾರದ ಹಂತಗಳನ್ನು ನಕಲಿಸಿ">Copy Fix Steps</button>
+        </div>
+      </details>
+      <details class="acc" id="error-verification-track">
+        <summary data-en="Institute &amp; District Nodal Officer verification tracking" data-kn="ಕಾಲೇಜ್ ಮತ್ತು ಜಿಲ್ಲಾ ನೋಡಲ್ ಅಧಿಕಾರಿ ಪರಿಶೀಲನೆ ಟ್ರ್ಯಾಕಿಂಗ್">Institute &amp; District Nodal Officer verification tracking</summary>
+        <div class="acc-body">
+          <ol class="steps">
+            <li>After submission, NSP moves the application through: Institute Nodal Officer (INO) verification → District Nodal Officer (DNO) verification → sanction → PFMS payment.</li>
+            <li>Log in to NSP → “Application Status” to see the exact stage and the date of the last action.</li>
+            <li>If it shows “Pending at Institute” for more than 15 days, visit the college scholarship section with the application ID — the INO has to verify your attendance, marks and fees physically.</li>
+            <li>After the institute, the file goes to the District Nodal Officer of your district (for most schemes). DNO verification usually needs no visit from you.</li>
+            <li>If the institute has verified but the status has not moved in 3 weeks, contact the District Nodal Officer through the district education or social welfare office with the application ID.</li>
+            <li>Keep the acknowledgement printout and screenshots — every escalation asks for the application ID and dates.</li>
+          </ol>
+          <button class="copy-fix btn btn-sm" type="button" data-en="Copy Fix Steps" data-kn="ಪರಿಹಾರದ ಹಂತಗಳನ್ನು ನಕಲಿಸಿ">Copy Fix Steps</button>
+        </div>
+      </details>
+      <details class="acc" id="error-defect">
+        <summary data-en="Defect application resubmission" data-kn="Defect ಆದ ಅರ್ಜಿಯ ಪುನಃ ಸಲ್ಲಿಕೆ">Defect application resubmission</summary>
+        <div class="acc-body">
+          <ol class="steps">
+            <li>A “defect” means the application was returned for a correction — it is not a rejection. The defect reason is written in red on the application page.</li>
+            <li>Log in → Application Status → open the application → read each defect line (for example wrong bank IFSC, blurred photo, missing certificate).</li>
+            <li>Fix only the flagged fields; do not change other details — changing verified data re-triggers institute verification.</li>
+            <li>Re-upload documents in the exact format shown (size + JPEG/PDF). Use the <a href="../tools/doc-fixer.html">offline Doc Fixer</a> if file size is the issue.</li>
+            <li>Click “Resubmit” before the defect last date printed on the page — after that the application closes and you must wait for the next season.</li>
+            <li>Inform the institute that you have resubmitted, since the file returns to the INO queue.</li>
+          </ol>
+          <button class="copy-fix btn btn-sm" type="button" data-en="Copy Fix Steps" data-kn="ಪರಿಹಾರದ ಹಂತಗಳನ್ನು ನಕಲಿಸಿ">Copy Fix Steps</button>
+        </div>
+      </details>
+      <details class="acc" id="error-pfms">
+        <summary data-en="PFMS payment status tracking" data-kn="PFMS ಪಾವತಿ ಸ್ಥಿತಿ ಟ್ರ್ಯಾಕಿಂಗ್">PFMS payment status tracking</summary>
+        <div class="acc-body">
+          <ol class="steps">
+            <li>Once sanctioned, the money is released through PFMS to your Aadhaar-seeded bank account. The NSP status page shows the sanction; PFMS shows the payment.</li>
+            <li>Open pfms.nic.in → “Know Your Payment” → enter the account number + IFSC or the Aadhaar number → search.</li>
+            <li>The PFMS page lists the payment and its status: “Sent to bank”, “Credit confirmed” or a failure reason.</li>
+            <li>If NSP says sanctioned but PFMS shows nothing after 3–4 weeks, contact the institute nodal officer to confirm the payment file was uploaded.</li>
+            <li>“Account not seeded / DBT failure” → check Aadhaar seeding on myaadhaar.uidai.gov.in and fix it first — see the <a href="abc-apaar-npci.html#error-npci-check">NPCI seeding fix</a>.</li>
+            <li>Once seeding is fixed, the next payment batch retries automatically — no re-application is needed.</li>
+          </ol>
+          <button class="copy-fix btn btn-sm" type="button" data-en="Copy Fix Steps" data-kn="ಪರಿಹಾರದ ಹಂತಗಳನ್ನು ನಕಲಿಸಿ">Copy Fix Steps</button>
+        </div>
+      </details>
+    </div>
+  </section>
+  <section class="section" id="escalation" aria-labelledby="esc-h">
+    <div class="section-head"><span class="section-num">5</span><h2 id="esc-h" data-en="Where to Go If Online Fails" data-kn="ಆನ್‌ಲೈನ್ ವಿಫಲವಾದರೆ ಎಲ್ಲಿಗೆ ಹೋಗಬೇಕು">Where to Go If Online Fails</h2></div>
+    <table class="tbl">
+      <caption data-en="Start at Tier 1. If nothing moves in 7 working days, go to the next tier with the same papers and the earlier visit dates." data-kn="ಹಂತ 1 ರಿಂದ ಪ್ರಾರಂಭಿಸಿ. 7 ಕೆಲಸದ ದಿನಗಳಲ್ಲಿ ಪರಿಹಾರವಾಗದಿದ್ದರೆ ಅದೇ ದಾಖಲೆಗಳೊಂದಿಗೆ ಮುಂದಿನ ಹಂತಕ್ಕೆ ಹೋಗಿ.">Start at Tier 1. If nothing moves in 7 working days, go to the next tier with the same papers and the earlier visit dates.</caption>
+      <thead><tr><th data-en="Tier" data-kn="ಹಂತ">Tier</th><th data-en="Who to contact" data-kn="ಯಾರನ್ನು ಸಂಪರ್ಕಿಸಬೇಕು">Who to contact</th><th data-en="How to reach" data-kn="ಹೇಗೆ ತಲುಪಬೇಕು">How to reach</th><th data-en="What to carry" data-kn="ಏನು ತೆಗೆದುಕೊಂಡು ಹೋಗಬೇಕು">What to carry</th></tr></thead>
+      <tbody>
+        <tr>
+          <td data-label="Tier"><span class="tier-tag t1">Tier 1</span><br><strong data-en="Institute Nodal Officer (college scholarship section)" data-kn="ಕಾಲೇಜ್ ನೋಡಲ್ ಅಧಿಕಾರಿ (ವಿದ್ಯಾರ್ಥಿವೇತನ ವಿಭಾಗ)">Institute Nodal Officer (college scholarship section)</strong></td>
+          <td data-label="How to reach">Visit the college scholarship section with the application ID — the INO can verify the application, correct a defect and upload the payment file.</td>
+          <td data-label="What to carry"><span data-en="Application ID, OTR number, marks cards, bank passbook" data-kn="ಅರ್ಜಿ ಐಡಿ, OTR ಸಂಖ್ಯೆ, ಅಂಕಪಟ್ಟಿ, ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್">Application ID, OTR number, marks cards, bank passbook</span></td>
+        </tr>
+        <tr>
+          <td data-label="Tier"><span class="tier-tag t2">Tier 2</span><br><strong data-en="District Nodal Officer / District Education or Social Welfare office" data-kn="ಜಿಲ್ಲಾ ನೋಡಲ್ ಅಧಿಕಾರಿ / ಜಿಲ್ಲಾ ಶಿಕ್ಷಣ ಅಥವಾ ಸಮಾಜ ಕಲ್ಯಾಣ ಕಚೇರಿ">District Nodal Officer / District Education or Social Welfare office</strong></td>
+          <td data-label="How to reach">Contact the DNO through the district office, or raise the issue on the NSP help desk using the “Contact Us” details on <a href="https://scholarships.gov.in/" target="_blank" rel="noopener noreferrer">scholarships.gov.in</a>.</td>
+          <td data-label="What to carry"><span data-en="Application ID, institute verification proof, screenshots" data-kn="ಅರ್ಜಿ ಐಡಿ, ಕಾಲೇಜ್ ಪರಿಶೀಲನೆಯ ಪುರಾವೆ, ಸ್ಕ್ರೀನ್‌ಶಾಟ್">Application ID, institute verification proof, screenshots</span></td>
+        </tr>
+        <tr>
+          <td data-label="Tier"><span class="tier-tag t3">Tier 3</span><br><strong data-en="NSP Helpdesk / CPGRAMS grievance" data-kn="NSP ಸಹಾಯವಾಣಿ / CPGRAMS ದೂರು">NSP Helpdesk / CPGRAMS grievance</strong></td>
+          <td data-label="How to reach">Use the NSP Helpdesk contact printed under “Contact Us” on scholarships.gov.in, or file at <a href="https://pgportal.gov.in/" target="_blank" rel="noopener noreferrer">pgportal.gov.in</a>.</td>
+          <td data-label="What to carry"><span data-en="Application ID, OTR, PFMS status screenshot, dates of visits" data-kn="ಅರ್ಜಿ ಐಡಿ, OTR, PFMS ಸ್ಥಿತಿಯ ಸ್ಕ್ರೀನ್‌ಶಾಟ್, ಭೇಟಿಯ ದಿನಾಂಕ">Application ID, OTR, PFMS status screenshot, dates of visits</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="section" aria-labelledby="rel-h">
+    <div class="section-head"><h2 id="rel-h" data-en="Related Guides" data-kn="ಸಂಬಂಧಿತ ಮಾರ್ಗದರ್ಶಿಗಳು">Related Guides</h2></div>
+    <ul class="related-links">
+      <li><a href="abc-apaar-npci.html">ABC / APAAR ID &amp; NPCI Bank Seeding Helper ›</a></li>
+      <li><a href="ssp-post-matric.html">Karnataka SSP Post-Matric Scholarship Helper ›</a></li>
+      <li><a href="../tools/doc-fixer.html">Offline Photo &amp; PDF Size Fixer ›</a></li>
+    </ul>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer">Independent informational helper only. Not affiliated with any government or university body. All action buttons redirect directly to official portals.</p>
+    <ul class="foot-nav">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="uucms.html">UUCMS</a></li>
+      <li><a href="ssp-post-matric.html">SSP Post-Matric</a></li>
+      <li><a href="nadakacheri.html">Nadakacheri</a></li>
+      <li><a href="seva-sindhu.html">Seva Sindhu</a></li>
+      <li><a href="nsp-otr.html">NSP &amp; OTR</a></li>
+      <li><a href="abc-apaar-npci.html">APAAR &amp; NPCI</a></li>
+      <li><a href="../tools/doc-fixer.html">Doc Fixer</a></li>
+      <li><a href="../legal/about.html">About</a></li>
+      <li><a href="../legal/privacy.html">Privacy</a></li>
+      <li><a href="../legal/disclaimer.html">Disclaimer</a></li>
+    </ul>
+    <p class="foot-note">© <span data-year>2026</span> FormClear. No Aadhaar numbers, OTPs, passwords or files are collected on this site.</p>
+  </div>
+</footer>
+<script src="../assets/js/app.js" defer></script>
+<script src="../assets/js/guide.js" defer></script>
+</body>
+</html>

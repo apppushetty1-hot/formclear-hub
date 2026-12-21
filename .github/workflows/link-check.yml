@@ -1,0 +1,40 @@
+name: Link Check (Lychee)
+
+on:
+  schedule:
+    - cron: "0 2 * * 1"   # every Monday 02:00 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Audit every .gov.in / .nic.in action URL with Lychee
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --accept 200,206,301,302,307,308,403,429
+            --max-retries 2
+            --timeout 30
+            --exclude-mail
+            --exclude-path .github
+            .
+          fail: true
+
+      - name: Open an issue when a link breaks
+        if: failure()
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "Broken link detected by Lychee"
+          content-filepath: ./lychee/out.md
+          labels: link-check, automated

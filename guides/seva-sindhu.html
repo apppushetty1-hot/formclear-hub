@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seva Sindhu / Seva One Helper — Login Migration, Status Tracking Box Trap, Aadhaar e-Sign Failures &amp; DigiLocker Fetch | FormClear</title>
+<meta name="description" content="Seva One and Seva Sindhu fixes: citizen login migration, avoiding the wrong status tracking box (Revenue vs Other Departments vs Student Bus Pass), fixing Aadhaar e-Sign / OTP pop-up failures and fetching approved certificates from DigiLocker. Official links to sevaone.karnataka.gov.in and sevasindhu.karnataka.gov.in.">
+<link rel="canonical" href="https://formclear-hub.pages.dev/guides/seva-sindhu.html">
+<meta name="theme-color" content="#0c2650">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Seva Sindhu / Seva One Helper — Login Migration, Status Tracking Box Trap, Aadhaar e-Sign Failures &amp; DigiLocker Fetch | FormClear">
+<meta property="og:description" content="Seva One and Seva Sindhu fixes: citizen login migration, avoiding the wrong status tracking box (Revenue vs Other Departments vs Student Bus Pass), fixing Aadhaar e-Sign / OTP pop-up failures and fetching approved certificates from DigiLocker. Official links to sevaone.karnataka.gov.in and sevasindhu.karnataka.gov.in.">
+<meta property="og:url" content="https://formclear-hub.pages.dev/guides/seva-sindhu.html">
+<meta property="og:site_name" content="FormClear">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Seva Sindhu / Seva One — FormClear">
+<meta name="twitter:description" content="Seva One and Seva Sindhu fixes: citizen login migration, avoiding the wrong status tracking box (Revenue vs Other Departments vs Student Bus Pass), fixing Aadhaar e-Sign / OTP pop-up failures and fetching approved certificates from DigiLocker. Official links to sevaone.karnataka.gov.in and sevasindhu.karnataka.gov.in.">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/main.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Citizen login migration to Seva One",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "1. Seva One is the single citizen login for Seva Sindhu services. Your old Seva Sindhu username and password still work on the Seva One sign-in page. 2. Open sevaone.karnataka.gov.in → Sign in → enter the mobile number / username you used on Seva Sindhu → Continue. 3. Enter the OTP sent to the registered mobile. If the OTP arrives but login fails, wait 2 minutes and request a fresh OTP — old OTPs expire quickly. 4. On first login Seva One asks you to confirm your profile (name and Aadhaar-linked details). Confirm only if the details match your Aadhaar. 5. “User not found” means the mobile was never registered on Seva Sindhu — use “New user / Register” with the same mobile and Aadhaar to create one profile. 6. Do not create a second account with a different mobile — duplicate profiles split your applications and the counter cannot merge them. If it happens, call the Seva One helpdesk with both mobile numbers."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Avoid the “Wrong Status Tracking Box” trap",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "1. The status page has separate tracking boxes for different departments. A number entered in the wrong box shows “Record not found” even when the application is progressing. 2. Revenue Department box → for Nadakacheri services (caste, income, domicile). Use the 15-digit RD number. 3. Other Departments box → for Sakala / GSC department services (food & civil supplies, labour, minority welfare, etc.). Use the GSC / Sakala acknowledgement number. 4. Student Bus Pass box → for bus pass applications. Use the bus pass reference number printed on the receipt. 5. Copy the number from the acknowledgement slip exactly — GSC numbers and Sakala tokens are different from the RD number. 6. If the right box still shows no record, wait 24 hours after submitting (records sync overnight) and try again before assuming a failure."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Fix Aadhaar e-Sign / OTP browser pop-up failures",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "1. Aadhaar e-Sign opens a separate pop-up window from the e-sign provider. Mobile browsers and in-app browsers (WhatsApp, Instagram, Facebook) block it by default. 2. Open the page in Chrome directly — copy the link and paste it in Chrome, not in the app's in-app browser. 3. Allow pop-ups: Chrome ⋮ → Settings → Site settings → Pop-ups and redirects → Allow for the Seva One site. 4. Allow third-party cookies for the site: tap the lock icon in the address bar → Cookies → Allow. The e-sign window needs them. 5. The Aadhaar OTP goes only to the Aadhaar-linked mobile. If that number is old, update it at an Aadhaar centre first — the portal cannot send the OTP anywhere else. 6. If the OTP fails three times, wait 30 minutes before retrying. Do not refresh the e-sign window — refreshing cancels the request and you must restart the signing step. 7. Where the service offers “OTP-based signing” (signing with the mobile OTP instead of Aadhaar e-Sign), use it — it succeeds on mobile far more often."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Fetch approved certificates via DigiLocker",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "1. Once the department approves the certificate it is available in DigiLocker without waiting for the counter printout. 2. Open digilocker.gov.in → Sign in with your mobile number or Aadhaar and the OTP. 3. Go to “Issued Documents” / “Document Wallet” and search for “Karnataka Revenue Department”, “Caste Certificate”, “Income Certificate” or “Domicile”. 4. Select your certificate (match the RD number) → “Fetch” / “Pull” the document → “Download” the PDF. 5. The DigiLocker copy carries a verifiable QR/signature; universities accept it the same way as the Nadakacheri signed PDF. 6. If the certificate does not appear, the department has not pushed it yet — it can take 24–72 hours after approval; use the direct download from Nadakacheri in the meantime."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Sakala / GSC acknowledgement not found",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "1. Sakala is the right-to-service layer; the acknowledgement number (GSC / Sakala token) is printed on the receipt given at the counter and sent by SMS. 2. Check that you are using the GSC / Sakala number — not the RD number, not the application ID, not the transaction ID. 3. Track it in the “Other Departments” box on the Seva One status page, or on the Sakala portal, with the exact number as printed. 4. If the receipt is lost, the counter can reprint it with your Aadhaar and application date; Grama One centres can also look it up. 5. “Record not found” 24 hours after submission usually means the counter entered the number against another service — visit the counter with the receipt photo and ask them to correct the entry. 6. Once the timeline ends (usually 7–30 days depending on the service), escalate with the GSC number to the department's grievance helpline listed on the acknowledgement."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://formclear-hub.pages.dev/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Seva Sindhu / Seva One",
+   "item": "https://formclear-hub.pages.dev/guides/seva-sindhu.html"
+  }
+ ]
+}
+</script>
+</head>
+<body data-page="guide" data-guide="seva-sindhu">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">FC</span><span class="brand-text">FormClear<small>Zero-Confusion Portal Hub</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="../index.html">Home</a><a href="../tools/doc-fixer.html">Doc Fixer</a><a href="../legal/about.html">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › Caste &amp; Income Certificates › Seva Sindhu / Seva One</nav>
+  <section class="guide-hero" aria-labelledby="guide-title">
+    <div class="guide-top">
+      <span class="badge badge-domain">Official: sevaone.karnataka.gov.in</span>
+      <div class="lang-toggle" role="group" aria-label="Language / ಭಾಷೆ">
+        <button type="button" data-lang="en" aria-pressed="true">English</button>
+        <button type="button" data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+      </div>
+    </div>
+    <h1 id="guide-title" data-en="Seva Sindhu / Seva One (Seva Sindhu GSC) Helper" data-kn="ಸೇವಾ ಸಿಂಧು / ಸೇವಾ ಒನ್ (ಸೇವಾ ಸಿಂಧು GSC) ಸಹಾಯಕ">Seva Sindhu / Seva One (Seva Sindhu GSC) Helper</h1>
+    <p class="lede" data-en="Which login to use after the Seva One migration, why a valid application shows “record not found”, how to get Aadhaar e-Sign past the mobile pop-up blocker, and how to pull the approved certificate from DigiLocker." data-kn="ಸೇವಾ ಒನ್‌ಗೆ ಬದಲಾದ ಮೇಲೆ ಯಾವ ಲಾಗಿನ್ ಬಳಸಬೇಕು, ಸರಿಯಾದ ಅರ್ಜಿಗೆ “ದಾಖಲೆ ಸಿಗಲಿಲ್ಲ” ಏಕೆ ಬರುತ್ತದೆ, ಮೊಬೈಲ್ ಪಾಪ್-ಅಪ್ ತಡೆದಾಗ e-Sign ಹೇಗೆ ಪೂರ್ಣಗೊಳಿಸುವುದು ಮತ್ತು DigiLocker ನಿಂದ ಅನುಮೋದಿತ ಪ್ರಮಾಣಪತ್ರ ಪಡೆಯುವುದು.">Which login to use after the Seva One migration, why a valid application shows “record not found”, how to get Aadhaar e-Sign past the mobile pop-up blocker, and how to pull the approved certificate from DigiLocker.</p>
+    <div class="meta-row"><span class="badge badge-kn">Karnataka</span><span class="badge">Caste &amp; Income Certificates</span><span class="badge badge-live">Updated Dec 2026</span></div>
+  </section>
+  <section class="section" aria-labelledby="actions-h">
+    <div class="section-head"><span class="section-num">2</span><h2 id="actions-h" data-en="Direct Official Actions" data-kn="ನೇರ ಅಧಿಕೃತ ಕ್ರಿಯೆಗಳು">Direct Official Actions</h2></div>
+    <div class="action-bar">
+      <a class="btn btn-primary" href="https://sevaone.karnataka.gov.in/" target="_blank" rel="noopener noreferrer"><span><span data-en="Login / Apply on Seva One" data-kn="ಸೇವಾ ಒನ್ ಲಾಗಿನ್ / ಅರ್ಜಿ">Login / Apply on Seva One</span><br><small>Unified citizen login for Seva Sindhu services</small></span></a>
+      <a class="btn" href="https://sevasindhu.karnataka.gov.in/" target="_blank" rel="noopener noreferrer"><span><span data-en="Seva Sindhu (GSC) Portal" data-kn="ಸೇವಾ ಸಿಂಧು (GSC) ಪೋರ್ಟಲ್">Seva Sindhu (GSC) Portal</span><br><small>Department service applications</small></span></a>
+      <a class="btn" href="https://sevaone.karnataka.gov.in/" target="_blank" rel="noopener noreferrer"><span><span data-en="Check Application Status" data-kn="ಅರ್ಜಿಯ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ">Check Application Status</span><br><small>Seva One → Track application → pick the RIGHT box</small></span></a>
+      <a class="btn" href="https://www.digilocker.gov.in/" target="_blank" rel="noopener noreferrer"><span><span data-en="DigiLocker — Fetch Certificate" data-kn="DigiLocker — ಪ್ರಮಾಣಪತ್ರ ಪಡೆಯಿರಿ">DigiLocker — Fetch Certificate</span><br><small>Issued Documents → Karnataka departments</small></span></a>
+    </div>
+    <p class="note">All four buttons open the official sevaone.karnataka.gov.in page in a new tab. Check the domain in the address bar before typing anything.</p>
+  </section>
+  <section class="section" id="checklist" aria-labelledby="checklist-h">
+    <div class="section-head"><span class="section-num">3</span><h2 id="checklist-h" data-en="Zero-Rejection Document Checklist" data-kn="ಶೂನ್ಯ-ತಿರಸ್ಕಾರ ದಾಖಲೆ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ">Zero-Rejection Document Checklist</h2></div>
+    <p data-en="Tick each box as you keep the document ready. Ticks are stored only in this browser on your phone — nothing is sent anywhere." data-kn="ದಾಖಲೆ ಸಿದ್ಧವಾದಂತೆ ಟಿಕ್ ಮಾಡಿ. ಟಿಕ್‌ಗಳು ನಿಮ್ಮ ಫೋನ್ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತವೆ — ಎಲ್ಲಿಗೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.">Tick each box as you keep the document ready. Ticks are stored only in this browser on your phone — nothing is sent anywhere.</p>
+    <div class="ready-row">
+      <progress id="ready-meter" max="9" value="0" aria-label="Checklist readiness"></progress>
+      <span class="ready-text"><strong id="ready-count">0 / 9</strong> <span data-en="ready" data-kn="ಸಿದ್ಧ">ready</span></span>
+      <button class="btn btn-sm" type="button" id="reset-checks" data-en="Reset checklist" data-kn="ಪಟ್ಟಿ ಮರುಹೊಂದಿಸಿ">Reset checklist</button>
+    </div>
+    <ul class="checklist">
+      <li class="check-item"><label><input type="checkbox" data-key="mobile"><span><span data-en="Registered mobile number (the one used on Seva Sindhu)" data-kn="ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ (ಸೇವಾ ಸಿಂಧುನಲ್ಲಿ ಬಳಸಿದ ಒಂದೇ ಸಂಖ್ಯೆ)">Registered mobile number (the one used on Seva Sindhu)</span><span class="spec">Login OTP and e-Sign OTP go here</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="aadhaar"><span><span data-en="Aadhaar number with an Aadhaar-linked mobile" data-kn="ಆಧಾರ್ ಲಿಂಕ್ ಮೊಬೈಲ್ ಇರುವ ಆಧಾರ್ ಸಂಖ್ಯೆ">Aadhaar number with an Aadhaar-linked mobile</span><span class="spec">Needed for e-Sign · never share the OTP with anyone</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="gsc"><span><span data-en="Application / acknowledgement number (GSC, SE or Sakala token)" data-kn="ಅರ್ಜಿ / ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆ (GSC, SE ಅಥವಾ ಸಕಾಲ ಟೋಕನ್)">Application / acknowledgement number (GSC, SE or Sakala token)</span><span class="spec">Printed on the counter receipt and sent by SMS</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="rd"><span><span data-en="15-digit RD number for Revenue Department services" data-kn="ಕಂದಾಯ ಇಲಾಖೆ ಸೇವೆಗಳಿಗೆ 15 ಅಂಕಿಗಳ RD ಸಂಖ್ಯೆ">15-digit RD number for Revenue Department services</span><span class="spec">Caste / income / domicile certificates (Nadakacheri)</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="digilocker"><span><span data-en="DigiLocker account signed in with the same Aadhaar" data-kn="ಅದೇ ಆಧಾರ್‌ನಿಂದ ಸೈನ್ ಇನ್ ಆದ DigiLocker ಖಾತೆ">DigiLocker account signed in with the same Aadhaar</span><span class="spec">digilocker.gov.in · used to fetch the approved certificate</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="docs"><span><span data-en="Proof documents for the service (marks card, ration card, income proof)" data-kn="ಸೇವೆಗೆ ಬೇಕಾದ ದಾಖಲೆಗಳು (ಅಂಕಪಟ್ಟಿ, ರೇಷನ್ ಕಾರ್ಡ್, ಆದಾಯ ದಾಖಲೆ)">Proof documents for the service (marks card, ration card, income proof)</span><span class="spec">One PDF per document · under 200 KB</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="photo"><span><span data-en="Passport photo if the service asks" data-kn="ಸೇವೆ ಕೇಳಿದರೆ ಪಾಸ್‌ಪೋರ್ಟ್ ಫೋಟೋ">Passport photo if the service asks</span><span class="spec">JPEG · under 50 KB</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="sign"><span><span data-en="Signature scan if the service asks" data-kn="ಸೇವೆ ಕೇಳಿದರೆ ಸಹಿ ಸ್ಕ್ಯಾನ್">Signature scan if the service asks</span><span class="spec">JPEG · under 20 KB</span></span></label></li>
+      <li class="check-item"><label><input type="checkbox" data-key="bank"><span><span data-en="Aadhaar-linked bank account details for benefit services" data-kn="ಲಾಭ ಸೇವೆಗಳಿಗೆ ಆಧಾರ್ ಲಿಂಕ್ ಬ್ಯಾಂಕ್ ಖಾತೆಯ ವಿವರ">Aadhaar-linked bank account details for benefit services</span><span class="spec">Account number + IFSC in the applicant&#x27;s own name</span></span></label></li>
+    </ul>
+    <div class="dep-warning" role="note">
+      <h3 data-en="Order — Seva One Login → Application → e-Sign → Right Status Box → DigiLocker" data-kn="ಕ್ರಮ — ಸೇವಾ ಒನ್ ಲಾಗಿನ್ → ಅರ್ಜಿ → e-Sign → ಸರಿಯಾದ ಸ್ಥಿತಿ ಬಾಕ್ಸ್ → DigiLocker">Order — Seva One Login → Application → e-Sign → Right Status Box → DigiLocker</h3>
+      <div class="dep-chain">
+        <span class="dep-step">Seva One login</span>
+        <span class="dep-arrow" aria-hidden="true">→</span>
+        <span class="dep-step">Service application</span>
+        <span class="dep-arrow" aria-hidden="true">→</span>
+        <span class="dep-step">Aadhaar e-Sign</span>
+        <span class="dep-arrow" aria-hidden="true">→</span>
+        <span class="dep-step">Status in the right box</span>
+        <span class="dep-arrow" aria-hidden="true">→</span>
+        <span class="dep-step">DigiLocker download</span>
+      </div>
+      <ol>
+        <li data-en="Log in to Seva One once and confirm the mobile and Aadhaar are the same ones used on your old Seva Sindhu account." data-kn="ಸೇವಾ ಒನ್‌ಗೆ ಒಮ್ಮೆ ಲಾಗಿನ್ ಆಗಿ, ನಿಮ್ಮ ಮೊಬೈಲ್ ಮತ್ತು ಆಧಾರ್ ಹಳೆಯ ಸೇವಾ ಸಿಂಧು ಖಾತೆಯಲ್ಲಿದ್ದಂಥದ್ದೇ ಆಗಿದೆಯೇ ಖಚಿತಪಡಿಸಿ.">Log in to Seva One once and confirm the mobile and Aadhaar are the same ones used on your old Seva Sindhu account.</li>
+        <li data-en="Pick the service and department correctly — Revenue Department services (caste/income certificates) belong to Nadakacheri, everything else to its own department." data-kn="ಸೇವೆ ಮತ್ತು ಇಲಾಖೆಯನ್ನು ಸರಿಯಾಗಿ ಆಯ್ಕೆ ಮಾಡಿ — ಕಂದಾಯ ಇಲಾಖೆಯ ಸೇವೆಗಳು (ಜಾತಿ/ಆದಾಯ) ನಾಡಕಚೇರಿಗೆ ಸೇರಿದ್ದು, ಉಳಿದವು ತಮ್ಮ ಇಲಾಖೆಗೆ ಸೇರುತ್ತವೆ.">Pick the service and department correctly — Revenue Department services (caste/income certificates) belong to Nadakacheri, everything else to its own department.</li>
+        <li data-en="Complete Aadhaar e-Sign (or OTP-based signing where the service allows it) in Chrome with pop-ups allowed." data-kn="ಪಾಪ್-ಅಪ್ ಅನುಮತಿ ಇರುವ Chrome ನಲ್ಲಿ ಆಧಾರ್ e-Sign (ಅಥವಾ ಸೇವೆ ಅನುಮತಿಸಿದರೆ OTP ಸಹಿ) ಪೂರ್ಣಗೊಳಿಸಿ.">Complete Aadhaar e-Sign (or OTP-based signing where the service allows it) in Chrome with pop-ups allowed.</li>
+        <li data-en="Track with the right box: RD number → Revenue, GSC/Sakala number → Other Departments, bus pass number → Student Bus Pass." data-kn="ಸರಿಯಾದ ಬಾಕ್ಸ್‌ನಲ್ಲಿ ಸ್ಥಿತಿ ನೋಡಿ: RD ಸಂಖ್ಯೆ → ಕಂದಾಯ, GSC/ಸಕಾಲ ಸಂಖ್ಯೆ → ಇತರ ಇಲಾಖೆಗಳು, ಬಸ್ ಪಾಸ್ ಸಂಖ್ಯೆ → ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್.">Track with the right box: RD number → Revenue, GSC/Sakala number → Other Departments, bus pass number → Student Bus Pass.</li>
+        <li data-en="Once approved, fetch the certificate from DigiLocker instead of waiting for the counter printout." data-kn="ಅನುಮೋದನೆ ಆದ ಮೇಲೆ ಕೌಂಟರ್ ಪ್ರಿಂಟ್‌ಗಾಗಿ ಕಾಯದೆ DigiLocker ನಿಂದ ಪ್ರಮಾಣಪತ್ರ ಪಡೆಯಿರಿ.">Once approved, fetch the certificate from DigiLocker instead of waiting for the counter printout.</li>
+      </ol>
+    </div>
+  </section>
+  <section class="section" id="fixes" aria-labelledby="fixes-h">
+    <div class="section-head"><span class="section-num">4</span><h2 id="fixes-h" data-en="Common Errors &amp; Step-by-Step Fixes" data-kn="ಸಾಮಾನ್ಯ ದೋಷಗಳು ಮತ್ತು ಹಂತ-ಹಂತದ ಪರಿಹಾರ">Common Errors &amp; Step-by-Step Fixes</h2></div>
+    <div class="accordion">
+      <details class="acc" id="error-sevaone-login">
+        <summary data-en="Citizen login migration to Seva One" data-kn="ಸೇವಾ ಒನ್‌ಗೆ ನಾಗರಿಕ ಲಾಗಿನ್ ವರ್ಗಾವಣೆ">Citizen login migration to Seva One</summary>
+        <div class="acc-body">
+          <ol class="steps">
+            <li>Seva One is the single citizen login for Seva Sindhu services. Your old Seva Sindhu username and password still work on the Seva One sign-in page.</li>
+            <li>Open sevaone.karnataka.gov.in → Sign in → enter the mobile number / username you used on Seva Sindhu → Continue.</li>
+            <li>Enter the OTP sent to the registered mobile. If the OTP arrives but login fails, wait 2 minutes and request a fresh OTP — old OTPs expire quickly.</li>
+            <li>On first login Seva One asks you to confirm your profile (name and Aadhaar-linked details). Confirm only if the details match your Aadhaar.</li>
+            <li>“User not found” means the mobile was never registered on Seva Sindhu — use “New user / Register” with the same mobile and Aadhaar to create one profile.</li>
+            <li>Do not create a second account with a different mobile — duplicate profiles split your applications and the counter cannot merge them. If it happens, call the Seva One helpdesk with both mobile numbers.</li>
+          </ol>
+          <p class="tip"><strong>Tip:</strong> After migration your old applications still show — they are linked to Aadhaar, not to the username.</p>
+          <button class="copy-fix btn btn-sm" type="button" data-en="Copy Fix Steps" data-kn="ಪರಿಹಾರದ ಹಂತಗಳನ್ನು ನಕಲಿಸಿ">Copy Fix Steps</button>
+        </div>
+      </details>
+      <details class="acc" id="error-status-box">
+        <summary data-en="Avoid the “Wrong Status Tracking Box” trap" data-kn="“ತಪ್ಪು ಸ್ಥಿತಿ ಟ್ರ್ಯಾಕಿಂಗ್ ಬಾಕ್ಸ್” ಬಲೆ ತಪ್ಪಿಸುವುದು">Avoid the “Wrong Status Tracking Box” trap</summary>
+        <div class="acc-body">
+          <ol class="steps">
+            <li>The status page has separate tracking boxes for different departments. A number entered in the wrong box shows “Record not found” even when the application is progressing.</li>
+            <li>Revenue Department box → for Nadakacheri services (caste, income, domicile). Use the 15-digit RD number.</li>
+            <li>Other Departments box → for Sakala / GSC department services (food & civil supplies, labour, minority welfare, etc.). Use the GSC / Sakala acknowledgement number.</li>
+            <li>Student Bus Pass box → for bus pass applications. Use the bus pass reference number printed on the receipt.</li>
+            <li>Copy the number from the acknowledgement slip exactly — GSC numbers and Sakala tokens are different from the RD number.</li>
+            <li>If the right box still shows no record, wait 24 hours after submitting (records sync overnight) and try again before assuming a failure.</li>
+          </ol>
+          <p class="warnbox"><strong>Warning:</strong> Never delete and re-apply because the wrong box said “record not found” — a second application can create a duplicate hold on the first.</p>
+          <button class="copy-fix btn btn-sm" type="button" data-en="Copy Fix Steps" data-kn="ಪರಿಹಾರದ ಹಂತಗಳನ್ನು ನಕಲಿಸಿ">Copy Fix Steps</button>
+        </div>
+      </details>
+      <details class="acc" id="error-esign">
+        <summary data-en="Fix Aadhaar e-Sign / OTP browser pop-up failures" data-kn="ಆಧಾರ್ e-Sign / OTP ಬ್ರೌಸರ್ ಪಾಪ್-ಅಪ್ ವೈಫಲ್ಯ ಪರಿಹಾರ">Fix Aadhaar e-Sign / OTP browser pop-up failures</summary>
+        <div class="acc-body">
+          <ol class="steps">
+            <li>Aadhaar e-Sign opens a separate pop-up window from the e-sign provider. Mobile browsers and in-app browsers (WhatsApp, Instagram, Facebook) block it by default.</li>
+            <li>Open the page in Chrome directly — copy the link and paste it in Chrome, not in the app's in-app browser.</li>
+            <li>Allow pop-ups: Chrome ⋮ → Settings → Site settings → Pop-ups and redirects → Allow for the Seva One site.</li>
+            <li>Allow third-party cookies for the site: tap the lock icon in the address bar → Cookies → Allow. The e-sign window needs them.</li>
+            <li>The Aadhaar OTP goes only to the Aadhaar-linked mobile. If that number is old, update it at an Aadhaar centre first — the portal cannot send the OTP anywhere else.</li>
+            <li>If the OTP fails three times, wait 30 minutes before retrying. Do not refresh the e-sign window — refreshing cancels the request and you must restart the signing step.</li>
+            <li>Where the service offers “OTP-based signing” (signing with the mobile OTP instead of Aadhaar e-Sign), use it — it succeeds on mobile far more often.</li>
+          </ol>
+          <p class="tip"><strong>Tip:</strong> If the pop-up keeps failing, complete the e-Sign step on a laptop at a cyber café or Grama One centre.</p>
+          <button class="copy-fix btn btn-sm" type="button" data-en="Copy Fix Steps" data-kn="ಪರಿಹಾರದ ಹಂತಗಳನ್ನು ನಕಲಿಸಿ">Copy Fix Steps</button>
+        </div>
+      </details>
+      <details class="acc" id="error-digilocker-fetch">
+        <summary data-en="Fetch approved certificates via DigiLocker" data-kn="DigiLocker ನಿಂದ ಅನುಮೋದಿತ ಪ್ರಮಾಣಪತ್ರ ಪಡೆಯುವುದು">Fetch approved certificates via DigiLocker</summary>
+        <div class="acc-body">
+          <ol class="steps">
+            <li>Once the department approves the certificate it is available in DigiLocker without waiting for the counter printout.</li>
+            <li>Open digilocker.gov.in → Sign in with your mobile number or Aadhaar and the OTP.</li>
+            <li>Go to “Issued Documents” / “Document Wallet” and search for “Karnataka Revenue Department”, “Caste Certificate”, “Income Certificate” or “Domicile”.</li>
+            <li>Select your certificate (match the RD number) → “Fetch” / “Pull” the document → “Download” the PDF.</li>
+            <li>The DigiLocker copy carries a verifiable QR/signature; universities accept it the same way as the Nadakacheri signed PDF.</li>
+            <li>If the certificate does not appear, the department has not pushed it yet — it can take 24–72 hours after approval; use the direct download from Nadakacheri in the meantime.</li>
+          </ol>
+          <button class="copy-fix btn btn-sm" type="button" data-en="Copy Fix Steps" data-kn="ಪರಿಹಾರದ ಹಂತಗಳನ್ನು ನಕಲಿಸಿ">Copy Fix Steps</button>
+        </div>
+      </details>
+      <details class="acc" id="error-sakala-gsc">
+        <summary data-en="Sakala / GSC acknowledgement not found" data-kn="ಸಕಾಲ / GSC ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆ ಸಿಗುತ್ತಿಲ್ಲ">Sakala / GSC acknowledgement not found</summary>
+        <div class="acc-body">
+          <ol class="steps">
+            <li>Sakala is the right-to-service layer; the acknowledgement number (GSC / Sakala token) is printed on the receipt given at the counter and sent by SMS.</li>
+            <li>Check that you are using the GSC / Sakala number — not the RD number, not the application ID, not the transaction ID.</li>
+            <li>Track it in the “Other Departments” box on the Seva One status page, or on the Sakala portal, with the exact number as printed.</li>
+            <li>If the receipt is lost, the counter can reprint it with your Aadhaar and application date; Grama One centres can also look it up.</li>
+            <li>“Record not found” 24 hours after submission usually means the counter entered the number against another service — visit the counter with the receipt photo and ask them to correct the entry.</li>
+            <li>Once the timeline ends (usually 7–30 days depending on the service), escalate with the GSC number to the department's grievance helpline listed on the acknowledgement.</li>
+          </ol>
+          <button class="copy-fix btn btn-sm" type="button" data-en="Copy Fix Steps" data-kn="ಪರಿಹಾರದ ಹಂತಗಳನ್ನು ನಕಲಿಸಿ">Copy Fix Steps</button>
+        </div>
+      </details>
+    </div>
+  </section>
+  <section class="section" id="escalation" aria-labelledby="esc-h">
+    <div class="section-head"><span class="section-num">5</span><h2 id="esc-h" data-en="Where to Go If Online Fails" data-kn="ಆನ್‌ಲೈನ್ ವಿಫಲವಾದರೆ ಎಲ್ಲಿಗೆ ಹೋಗಬೇಕು">Where to Go If Online Fails</h2></div>
+    <table class="tbl">
+      <caption data-en="Start at Tier 1. If nothing moves in 7 working days, go to the next tier with the same papers and the earlier visit dates." data-kn="ಹಂತ 1 ರಿಂದ ಪ್ರಾರಂಭಿಸಿ. 7 ಕೆಲಸದ ದಿನಗಳಲ್ಲಿ ಪರಿಹಾರವಾಗದಿದ್ದರೆ ಅದೇ ದಾಖಲೆಗಳೊಂದಿಗೆ ಮುಂದಿನ ಹಂತಕ್ಕೆ ಹೋಗಿ.">Start at Tier 1. If nothing moves in 7 working days, go to the next tier with the same papers and the earlier visit dates.</caption>
+      <thead><tr><th data-en="Tier" data-kn="ಹಂತ">Tier</th><th data-en="Who to contact" data-kn="ಯಾರನ್ನು ಸಂಪರ್ಕಿಸಬೇಕು">Who to contact</th><th data-en="How to reach" data-kn="ಹೇಗೆ ತಲುಪಬೇಕು">How to reach</th><th data-en="What to carry" data-kn="ಏನು ತೆಗೆದುಕೊಂಡು ಹೋಗಬೇಕು">What to carry</th></tr></thead>
+      <tbody>
+        <tr>
+          <td data-label="Tier"><span class="tier-tag t1">Tier 1</span><br><strong data-en="Grama One / Bapuji Seva Kendra / CSC operator" data-kn="ಗ್ರಾಮ ಒನ್ / ಬಾಪೂಜಿ ಸೇವಾ ಕೇಂದ್ರ / CSC ನಿರ್ವಾಹಕ">Grama One / Bapuji Seva Kendra / CSC operator</strong></td>
+          <td data-label="How to reach">Walk in with your Aadhaar and acknowledgement. They can reprint receipts, help with e-Sign and file the service application.</td>
+          <td data-label="What to carry"><span data-en="Aadhaar, acknowledgement receipt, service proof documents" data-kn="ಆಧಾರ್, ಸ್ವೀಕೃತಿ ರಸೀದಿ, ಸೇವೆಯ ದಾಖಲೆಗಳು">Aadhaar, acknowledgement receipt, service proof documents</span></td>
+        </tr>
+        <tr>
+          <td data-label="Tier"><span class="tier-tag t2">Tier 2</span><br><strong data-en="Department section officer named on the acknowledgement (Revenue: Tahsildar; other services: their department)" data-kn="ಸ್ವೀಕೃತಿಯಲ್ಲಿ ತಿಳಿಸಿದ ಇಲಾಖೆಯ ವಿಭಾಗಾಧಿಕಾರಿ (ಕಂದಾಯ: ತಹಶೀಲ್ದಾರ್)">Department section officer named on the acknowledgement (Revenue: Tahsildar; other services: their department)</strong></td>
+          <td data-label="How to reach">Visit the taluk / district office named on the receipt, or use the phone number printed on the acknowledgement slip.</td>
+          <td data-label="What to carry"><span data-en="GSC / Sakala number, receipt, proof documents" data-kn="GSC / ಸಕಾಲ ಸಂಖ್ಯೆ, ರಸೀದಿ, ದಾಖಲೆಗಳು">GSC / Sakala number, receipt, proof documents</span></td>
+        </tr>
+        <tr>
+          <td data-label="Tier"><span class="tier-tag t3">Tier 3</span><br><strong data-en="CM Helpline 1902 / Janaspandana / CPGRAMS" data-kn="ಮುಖ್ಯಮಂತ್ರಿ ಸಹಾಯವಾಣಿ 1902 / ಜನಸ್ಪಂದನ / CPGRAMS">CM Helpline 1902 / Janaspandana / CPGRAMS</strong></td>
+          <td data-label="How to reach">Dial <a href="tel:1902">1902</a>, file at <a href="https://janaspandana.karnataka.gov.in/" target="_blank" rel="noopener noreferrer">janaspandana.karnataka.gov.in</a>, or use <a href="https://pgportal.gov.in/" target="_blank" rel="noopener noreferrer">pgportal.gov.in</a>.</td>
+          <td data-label="What to carry"><span data-en="GSC number, dates, screenshots of every attempt" data-kn="GSC ಸಂಖ್ಯೆ, ದಿನಾಂಕಗಳು, ಪ್ರತಿ ಪ್ರಯತ್ನದ ಸ್ಕ್ರೀನ್‌ಶಾಟ್">GSC number, dates, screenshots of every attempt</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="section" aria-labelledby="rel-h">
+    <div class="section-head"><h2 id="rel-h" data-en="Related Guides" data-kn="ಸಂಬಂಧಿತ ಮಾರ್ಗದರ್ಶಿಗಳು">Related Guides</h2></div>
+    <ul class="related-links">
+      <li><a href="nadakacheri.html">Nadakacheri Caste &amp; Income Certificate Helper ›</a></li>
+      <li><a href="ssp-post-matric.html">Karnataka SSP Post-Matric Scholarship Helper ›</a></li>
+      <li><a href="../tools/doc-fixer.html">Offline Photo &amp; PDF Size Fixer ›</a></li>
+    </ul>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer">Independent informational helper only. Not affiliated with any government or university body. All action buttons redirect directly to official portals.</p>
+    <ul class="foot-nav">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="uucms.html">UUCMS</a></li>
+      <li><a href="ssp-post-matric.html">SSP Post-Matric</a></li>
+      <li><a href="nadakacheri.html">Nadakacheri</a></li>
+      <li><a href="seva-sindhu.html">Seva Sindhu</a></li>
+      <li><a href="nsp-otr.html">NSP &amp; OTR</a></li>
+      <li><a href="abc-apaar-npci.html">APAAR &amp; NPCI</a></li>
+      <li><a href="../tools/doc-fixer.html">Doc Fixer</a></li>
+      <li><a href="../legal/about.html">About</a></li>
+      <li><a href="../legal/privacy.html">Privacy</a></li>
+      <li><a href="../legal/disclaimer.html">Disclaimer</a></li>
+    </ul>
+    <p class="foot-note">© <span data-year>2026</span> FormClear. No Aadhaar numbers, OTPs, passwords or files are collected on this site.</p>
+  </div>
+</footer>
+<script src="../assets/js/app.js" defer></script>
+<script src="../assets/js/guide.js" defer></script>
+</body>
+</html>

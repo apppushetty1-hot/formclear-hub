@@ -1,0 +1,19 @@
+{
+  "name": "FormClear — Zero-Confusion Portal & Document Action Hub",
+  "short_name": "FormClear",
+  "description": "Official portal links, zero-rejection checklists and step-by-step fixes for Karnataka and All-India student portals.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f2e8",
+  "theme_color": "#0c2650",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

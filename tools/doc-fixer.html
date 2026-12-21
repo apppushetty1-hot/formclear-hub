@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline Photo &amp; PDF Size Fixer — Compress to 20/50/100 KB and Merge Certificates into One PDF | FormClear</title>
+<meta name="description" content="Compress passport photos and signatures to under 20 KB, 50 KB or 100 KB and combine certificate photos into a single PDF under 200 KB — 100% inside your browser. Zero uploads, zero files leave your device.">
+<link rel="canonical" href="https://formclear-hub.pages.dev/tools/doc-fixer.html">
+<meta name="theme-color" content="#0c2650">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Offline Photo &amp; PDF Size Fixer — FormClear">
+<meta property="og:description" content="Compress photos to exact KB targets and merge certificate pages into one PDF — entirely offline in your phone browser.">
+<meta property="og:url" content="https://formclear-hub.pages.dev/tools/doc-fixer.html">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body data-page="tool">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">FC</span><span class="brand-text">FormClear<small>Zero-Confusion Portal Hub</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="../index.html">Guides</a><a href="../tools/doc-fixer.html">Doc Fixer</a><a href="../legal/about.html">About</a></nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap narrow">
+    <section class="tool-hero">
+      <span class="kicker">Offline tool</span>
+      <h1>Photo &amp; PDF Size Fixer</h1>
+      <p class="lede">Make a passport photo or signature hit the portal's KB limit, or merge certificate photos into one PDF under 200 KB — without installing an app.</p>
+      <div class="trust-banner">🔒 100% Offline in Your Browser — Zero Files Leave Your Device</div>
+    </section>
+
+    <section class="panel" id="photo-tool" aria-labelledby="photo-h">
+      <h2 id="photo-h">1. Compress a photo or signature</h2>
+      <p class="note">Choose an image, pick a target size and press Compress. The image is redrawn on your phone's canvas and saved as JPEG — nothing is sent to any server.</p>
+      <div class="field">
+        <label for="photo-file">Photo / signature image (JPG or PNG)</label>
+        <input id="photo-file" type="file" accept="image/*">
+      </div>
+      <div class="field">
+        <label for="photo-target">Target size</label>
+        <select id="photo-target">
+          <option value="20">Under 20 KB — signature / thumb</option>
+          <option value="50" selected>Under 50 KB — passport photo</option>
+          <option value="100">Under 100 KB — high quality photo</option>
+          <option value="custom">Custom KB…</option>
+        </select>
+      </div>
+      <div class="field" id="photo-custom" hidden>
+        <label for="photo-custom-kb">Custom target (KB, 5–2048)</label>
+        <input id="photo-custom-kb" type="number" min="5" max="2048" value="60" inputmode="numeric">
+      </div>
+      <div class="field">
+        <label for="photo-maxdim">Maximum dimension (optional)</label>
+        <select id="photo-maxdim">
+          <option value="0" selected>Keep original dimensions</option>
+          <option value="600">600 px</option>
+          <option value="400">400 px</option>
+          <option value="200">200 px (small ID photo)</option>
+        </select>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" type="button" id="photo-go">Compress image</button>
+        <a class="btn btn-accent" id="photo-download" hidden download>Download compressed image</a>
+      </div>
+      <div class="kv" id="photo-stats"></div>
+      <div class="preview-box" id="photo-preview"></div>
+      <p class="note">Tip: portal photo boxes usually want 200 × 230 px and under 50 KB; signature boxes want 140 × 60 px and under 20 KB. If the portal shows a different number, pick Custom KB.</p>
+    </section>
+
+    <section class="panel" id="pdf-tool" aria-labelledby="pdf-h">
+      <h2 id="pdf-h">2. Combine certificate photos into one PDF</h2>
+      <p class="note">Photograph each page straight, then select the images here in the order you want them. Each image becomes one PDF page and the whole file is squeezed under your target size.</p>
+      <div class="field">
+        <label for="pdf-files">Certificate page images (select several)</label>
+        <input id="pdf-files" type="file" accept="image/*" multiple>
+      </div>
+      <ul class="file-list" id="pdf-list" aria-live="polite"></ul>
+      <div class="field">
+        <label for="pdf-target">Target PDF size</label>
+        <select id="pdf-target">
+          <option value="100">Under 100 KB</option>
+          <option value="200" selected>Under 200 KB (SSP / NSP upload)</option>
+          <option value="300">Under 300 KB</option>
+          <option value="500">Under 500 KB</option>
+        </select>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" type="button" id="pdf-go">Combine into one PDF</button>
+        <a class="btn btn-accent" id="pdf-download" hidden download>Download PDF</a>
+      </div>
+      <div class="kv" id="pdf-stats"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="how-h">
+      <h2 id="how-h">How to use it at a cyber café or on a bus</h2>
+      <ol class="tool-steps">
+        <li>Load this page once on the phone (after first load it is cached for offline use by the service worker).</li>
+        <li>For a photo: choose the image → pick “Under 50 KB” → Compress → Download → upload that file to the portal.</li>
+        <li>For certificates: photograph front and back → choose both images in order → “Under 200 KB” → Combine → Download.</li>
+        <li>Open the downloaded file once to confirm it is readable before uploading.</li>
+      </ol>
+      <p class="note">This tool never connects to the internet, never asks for Aadhaar or OTP and keeps no copy of your images. Closing the page clears everything.</p>
+    </section>
+
+    <section class="section" aria-labelledby="rel-h">
+      <div class="section-head"><h2 id="rel-h">Where this tool is used</h2></div>
+      <ul class="related-links">
+        <li><a href="../guides/ssp-post-matric.html#error-merge-pdf">SSP Post-Matric — merge multi-page certificates into one PDF ›</a></li>
+        <li><a href="../guides/nsp-otr.html#error-defect">NSP — fix a defect caused by file size ›</a></li>
+        <li><a href="../guides/uucms.html#error-fee-receipt">UUCMS — photo and signature size limits ›</a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer">Independent informational helper only. Not affiliated with any government or university body. All action buttons redirect directly to official portals.</p>
+    <ul class="foot-nav">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../guides/uucms.html">UUCMS</a></li>
+      <li><a href="../guides/ssp-post-matric.html">SSP Post-Matric</a></li>
+      <li><a href="../guides/nadakacheri.html">Nadakacheri</a></li>
+      <li><a href="../guides/seva-sindhu.html">Seva Sindhu</a></li>
+      <li><a href="../guides/nsp-otr.html">NSP &amp; OTR</a></li>
+      <li><a href="../guides/abc-apaar-npci.html">APAAR &amp; NPCI</a></li>
+      <li><a href="../legal/about.html">About</a></li>
+      <li><a href="../legal/privacy.html">Privacy</a></li>
+      <li><a href="../legal/disclaimer.html">Disclaimer</a></li>
+    </ul>
+    <p class="foot-note">© <span data-year>2026</span> FormClear. No Aadhaar numbers, OTPs, passwords or files are collected on this site.</p>
+  </div>
+</footer>
+<script src="../assets/js/vendor/pdf-lib.min.js" defer></script>
+<script src="../assets/js/app.js" defer></script>
+<script src="../assets/js/doc-fixer.js" defer></script>
+</body>
+</html>
